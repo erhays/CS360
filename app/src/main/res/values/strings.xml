@@ -1,0 +1,63 @@
+<resources>
+
+    <!-- Login Activity -->
+    <string name="app_name">wareforce</string>
+    <string name="login_headline">Sign in to view your inventory.</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="signin_button">Sign In</string>
+    <string name="signup_link">No account yet? <b>Sign up</b></string>
+
+    <!-- Inventory List Item Fragment -->
+    <string name="inventory_header_number">163</string>
+    <string name="inventory_header_description">in stock</string>
+    <string name="decrease_quantity">Decrease Quantity</string>
+    <string name="increase_quantity">Increase Quantity</string>
+    <string name="remove_item">Remove Item</string>
+
+    <!-- Update Item Activity -->
+    <string name="update_item">Add a new item.</string>
+    <string name="edit_item_title">Edit item.</string>
+    <string name="add_to_inventory">Add to inventory</string>
+    <string name="name_label">Item name</string>
+    <string name="name_hint">Enter item name</string>
+    <string name="category_label">Category</string>
+    <string name="category_placeholder">Choose</string>
+    <string name="sku_label">SKU</string>
+    <string name="sku_hint">Optional</string>
+    <string name="qty_label">Quantity on hand</string>
+    <string name="qty_hint">Enter a quantity</string>
+    <string name="threshold_label">Reorder amount</string>
+    <string name="threshold_hint">Enter an amount</string>
+    <string name="cost_label">Item cost</string>
+    <string name="cost_hint">$0.00</string>
+    <string name="save_button">Save changes</string>
+    <string name="delete_item">Remove Item</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!-- Signup Activity -->
+    <string name="signup_headline">Create an account.</string>
+    <string name="first_name_label">First name</string>
+    <string name="first_name_hint">John</string>
+    <string name="last_name_label">Last name</string>
+    <string name="last_name_hint">Smith</string>
+    <string name="phone_label">Phone number</string>
+    <string name="phone_hint">Optional</string>
+    <string name="password_length_label">Must be at least 8 characters</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="signin_link">Already have an account? <b>Sign In</b></string>
+
+    <!-- Item Detail Activity -->
+    <string name="edit_button">Edit</string>
+    <string name="in_stock">in stock</string>
+    <string name="reorder_label">Reorder at</string>
+    <string name="items">" items"</string>
+
+    <!-- Notification Channel -->
+    <string name="reorder_channel">Reorder Alerts</string>
+    <string name="channel_description">Alerts user when an item\'s stock is low</string>
+    <string name="low_stock_title">%s is running low</string>
+    <string name="low_stock_text">Only %d left</string>
+</resources>

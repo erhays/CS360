@@ -1,0 +1,29 @@
+# Build output
+/build
+/app/build
+/app/release
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+.kotlin/
+
+# Local machine config (SDK path, your username)
+local.properties
+
+# Android Studio / IntelliJ
+/.idea/
+*.iml
+
+# Signing keys: never commit these
+*.jks
+*.keystore
+
+# Memory dumps and OS files
+*.hprof
+.DS_Store
+Thumbs.db
